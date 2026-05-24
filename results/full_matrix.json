@@ -1,0 +1,1 @@
+{"cells": {"Battle->Chess": 1, "Battle->Poker": 1, "Battle->Markets": 1, "Chess->Battle": 0, "Chess->Poker": 1, "Chess->Markets": 0, "Poker->Battle": -1, "Poker->Chess": 0, "Poker->Markets": 0, "Markets->Battle": -1, "Markets->Chess": 0, "Markets->Poker": 0}, "score": {"Battle": 1.0, "Chess": 0.3333333333333333, "Poker": -0.3333333333333333, "Markets": -0.3333333333333333}}
